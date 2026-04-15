@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  
+  --color-bg: #F9FBFC;
+  --color-surface: #FFFFFF;
+  --color-border: #E8EDF2;
+  --color-text: #2D3748;
+  --color-text-dim: #718096;
+  --color-accent: #667EEA;
+  
+  /* New Darker Macaron Palette */
+  --color-p1: #C96A86; /* Strawberry Bean Paste Pink */
+  --color-p1-text: #C96A86;
+  
+  --color-p2: #C9776B; /* Coral Rose Pink */
+  --color-p2-text: #C9776B;
+  
+  --color-p3: #C98663; /* Peach Milk Tea Orange */
+  --color-p3-text: #C98663;
+
+  --color-p4: #A88632; /* Caramel Custard Yellow */
+  --color-p4-text: #A88632;
+
+  --color-p5: #9B8846; /* Almond Cocoa Yellow */
+  --color-p5-text: #9B8846;
+
+  --color-p6: #78914A; /* Avocado Gray Green */
+  --color-p6-text: #78914A;
+
+  --color-p7: #5F8F71; /* Mint Sage Green */
+  --color-p7-text: #5F8F71;
+
+  --color-p8: #5D89A8; /* Soda Fog Blue */
+  --color-p8-text: #5D89A8;
+
+  --color-p9: #7A78B8; /* Blueberry Milk Purple */
+  --color-p9-text: #7A78B8;
+
+  --color-p10: #8A72B5; /* Grape Gray Purple */
+  --color-p10-text: #8A72B5;
+  
+  --radius-theme: 12px;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-bg text-text;
+  }
+}
